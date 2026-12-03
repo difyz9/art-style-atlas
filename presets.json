@@ -1,0 +1,234 @@
+[
+  {
+    "slug": "shinkai-esque",
+    "name": "日系青春光影",
+    "name_en": "Japanese Youth Light",
+    "aliases": [
+      "新海诚",
+      "新海城",
+      "你的名字",
+      "天气之子",
+      "秒速五厘米"
+    ],
+    "base": "anime-art-style",
+    "note": "用高饱和积云、黄昏与蓝调时刻、镜头光晕、雨后城市与电车来描述这种氛围；不复制具体作品或角色。",
+    "note_en": "Use saturated cumulus skies, dusk-to-blue-hour gradients, lens flare, rain-washed cities and trains. Do not copy specific works or characters.",
+    "signature": [
+      "High-saturation cumulus skies",
+      "Dusk-to-blue-hour gradients",
+      "Backlight and lens flare",
+      "Rain-washed streets and trains",
+      "Youth figures against city vistas"
+    ],
+    "signature_zh": [
+      "高饱和积云与开阔天空",
+      "黄昏到蓝调时刻的渐变",
+      "逆光与镜头光晕",
+      "雨后街道与电车",
+      "青春人物与城市远景"
+    ],
+    "samples": [
+      {
+        "en": "Two students at a railway crossing, towering cumulus above, sunset gilding the utility poles",
+        "zh": "放学后的少年少女站在铁道口，积云压顶，夕阳把电线杆染成金色"
+      },
+      {
+        "en": "Rain-washed Tokyo corner, convenience-store light in puddles, a train passing in the distance",
+        "zh": "雨后的东京街角，便利店灯光映在积水里，远处电车驶过"
+      }
+    ],
+    "prompt_label": "日系青春光影氛围"
+  },
+  {
+    "slug": "ghibli-esque",
+    "name": "吉卜力式自然田园",
+    "name_en": "Ghibli-esque Nature",
+    "aliases": [
+      "吉卜力",
+      "宫崎骏",
+      "龙猫",
+      "千与千寻"
+    ],
+    "base": "anime-art-style",
+    "note": "手绘水彩背景、丰茂自然、温暖日常、飞行与风；描述宫崎骏作品常见的视觉语言，不复制具体角色。",
+    "note_en": "Hand-painted watercolor backgrounds, lush nature, warm everyday life, flight and wind. Describe the visual language without copying characters.",
+    "signature": [
+      "Hand-painted watercolor backgrounds",
+      "Lush layered greenery",
+      "Warm everyday detail",
+      "Flight and wind",
+      "Rounded, readable character shapes"
+    ],
+    "signature_zh": [
+      "手绘水彩背景",
+      "层次丰茂的绿意",
+      "温暖的日常细节",
+      "飞行与风",
+      "圆润易读的角色造型"
+    ],
+    "samples": [
+      {
+        "en": "A hillside kitchen garden after rain, laundry snapping in the wind, a cat on the fence",
+        "zh": "雨后的山坡菜园，晾衣在风里翻动，猫蹲在篱笆上"
+      },
+      {
+        "en": "A small aircraft over a patchwork valley at golden hour, clouds stacked behind",
+        "zh": "黄金时刻，一架小飞机掠过拼布般的山谷，身后层云堆叠"
+      }
+    ],
+    "prompt_label": "吉卜力式自然田园氛围"
+  },
+  {
+    "slug": "kyoani-esque",
+    "name": "京阿尼式日常",
+    "name_en": "Kyoto Animation Everyday",
+    "aliases": [
+      "京阿尼",
+      "京都动画",
+      "日常系"
+    ],
+    "base": "slice-of-life-manga-art-style",
+    "note": "精细的日常物件、柔和逆光、克制的微表情、校园空间与高完成度背景；不复制具体角色。",
+    "note_en": "Finely observed everyday objects, soft backlight, restrained micro-expressions, school spaces and highly finished backgrounds. Do not copy characters.",
+    "signature": [
+      "Finely observed everyday objects",
+      "Soft backlight and rim light",
+      "Restrained micro-expressions",
+      "Lived-in school spaces",
+      "Highly finished background detail"
+    ],
+    "signature_zh": [
+      "精细观察的日常物件",
+      "柔和逆光与轮廓光",
+      "克制的微表情",
+      "有生活痕迹的校园空间",
+      "高完成度的背景细节"
+    ],
+    "samples": [
+      {
+        "en": "A classroom after club practice, afternoon light on desks, a half-finished sketchbook",
+        "zh": "社团活动后的教室，午后的光落在课桌上，速写本翻到一半"
+      },
+      {
+        "en": "Two friends sharing an umbrella at a bus stop, rain beading on the plastic roof",
+        "zh": "两个朋友在公交站共撑一把伞，雨珠挂在塑料棚顶上"
+      }
+    ],
+    "prompt_label": "京阿尼式日常质感"
+  },
+  {
+    "slug": "guofeng-ink",
+    "name": "国风水墨",
+    "name_en": "Chinese Ink Wash",
+    "aliases": [
+      "国风",
+      "水墨",
+      "新中式",
+      "山水"
+    ],
+    "base": "song-dynasty-ink-painting-style",
+    "note": "宣纸留白、墨分五色、山水层叠、淡彩点染；适合国风海报、品牌视觉与包装。",
+    "note_en": "Rice-paper negative space, five ink tones, layered mountains and light color accents. Suited to Chinese-style posters, branding and packaging.",
+    "signature": [
+      "Generous rice-paper negative space",
+      "Five ink tones",
+      "Layered mountain masses",
+      "Light mineral-color accents",
+      "Calligraphic brush rhythm"
+    ],
+    "signature_zh": [
+      "大面积宣纸留白",
+      "墨分五色",
+      "层叠的山体量感",
+      "淡彩矿物色点染",
+      "书法性的运笔节奏"
+    ],
+    "samples": [
+      {
+        "en": "A lone pavilion above a sea of clouds, ink mountains fading into mist",
+        "zh": "云海之上的一座孤亭，墨色山峦渐隐于雾中"
+      },
+      {
+        "en": "A branch of plum blossom across a moonlit window, faint gold accents",
+        "zh": "月光窗前一枝梅花，点缀淡淡金色"
+      }
+    ],
+    "prompt_label": "国风水墨质感"
+  },
+  {
+    "slug": "cyberpunk-rain",
+    "name": "赛博朋克雨夜",
+    "name_en": "Cyberpunk Rain",
+    "aliases": [
+      "赛博朋克",
+      "霓虹雨夜",
+      "赛博雨夜"
+    ],
+    "base": "cyberpunk-art-style",
+    "note": "霓虹招牌、湿地反光、冷蓝与品红对比、密集管线与人群剪影；适合电影感海报与游戏场景。",
+    "note_en": "Neon signage, wet reflective ground, cold blue versus magenta, dense pipes and crowd silhouettes. Suited to cinematic posters and game scenes.",
+    "signature": [
+      "Layered neon signage",
+      "Wet reflective pavement",
+      "Cold blue and magenta contrast",
+      "Dense pipes and cables",
+      "Crowd silhouettes"
+    ],
+    "signature_zh": [
+      "层叠的霓虹招牌",
+      "湿润反光的地面",
+      "冷蓝与品红的对比",
+      "密集管线与电缆",
+      "人群剪影"
+    ],
+    "samples": [
+      {
+        "en": "A noodle stall under a leaking awning, neon reflected in the broth",
+        "zh": "漏雨的雨棚下一个小面摊，霓虹倒映在汤面里"
+      },
+      {
+        "en": "A courier crossing an elevated walkway, city signs stacked into the fog",
+        "zh": "信使走过高架步道，城市招牌层层叠进雾里"
+      }
+    ],
+    "prompt_label": "赛博朋克雨夜氛围"
+  },
+  {
+    "slug": "retro-90s-anime",
+    "name": "90 年代赛璐璐",
+    "name_en": "90s Cel Anime",
+    "aliases": [
+      "90年代动漫",
+      "赛璐璐",
+      "复古动漫"
+    ],
+    "base": "90s-anime-cell-animation-still",
+    "note": "赛璐璐平涂、胶片颗粒、复古配色、手绘背景、90 年代动画静帧；适合怀旧海报与音乐封面。",
+    "note_en": "Cel-shaded flats, film grain, retro palette, hand-painted backgrounds and 90s anime stills. Suited to nostalgic posters and music covers.",
+    "signature": [
+      "Cel-shaded flat colors",
+      "Visible film grain",
+      "Retro limited palette",
+      "Hand-painted backgrounds",
+      "90s TV-anime framing"
+    ],
+    "signature_zh": [
+      "赛璐璐平涂色块",
+      "可见胶片颗粒",
+      "复古限制色板",
+      "手绘背景",
+      "90 年代电视动画构图"
+    ],
+    "samples": [
+      {
+        "en": "A city rooftop at dusk, a lone figure with a Walkman, grain over the sky",
+        "zh": "黄昏的城市天台，一个戴着随身听的孤独身影，天空覆着颗粒"
+      },
+      {
+        "en": "A night train interior, fluorescent light, rain streaking the window",
+        "zh": "夜行列车车厢，日光灯发白，雨水在车窗上拉出长痕"
+      }
+    ],
+    "prompt_label": "90 年代赛璐璐质感"
+  }
+]
