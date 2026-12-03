@@ -1,0 +1,134 @@
+[
+ {
+  "slug": "japanese",
+  "name": "Japanese",
+  "zh": "日系",
+  "count": 44
+ },
+ {
+  "slug": "digital-art",
+  "name": "Digital Art",
+  "zh": "数字艺术",
+  "count": 414
+ },
+ {
+  "slug": "painting",
+  "name": "Painting",
+  "zh": "绘画",
+  "count": 413
+ },
+ {
+  "slug": "cultural-traditional",
+  "name": "Cultural & Traditional",
+  "zh": "文化与传统",
+  "count": 387
+ },
+ {
+  "slug": "art-movements",
+  "name": "Art Movements",
+  "zh": "艺术流派",
+  "count": 311
+ },
+ {
+  "slug": "drawing-illustration",
+  "name": "Drawing & Illustration",
+  "zh": "绘画与插画",
+  "count": 258
+ },
+ {
+  "slug": "aesthetics",
+  "name": "Aesthetics",
+  "zh": "美学",
+  "count": 237
+ },
+ {
+  "slug": "graphic-design",
+  "name": "Graphic Design & Typography",
+  "zh": "平面设计",
+  "count": 199
+ },
+ {
+  "slug": "architecture",
+  "name": "Architecture",
+  "zh": "建筑",
+  "count": 198
+ },
+ {
+  "slug": "retro-vintage",
+  "name": "Retro & Vintage",
+  "zh": "复古",
+  "count": 147
+ },
+ {
+  "slug": "sculpture-3d",
+  "name": "Sculpture & 3D",
+  "zh": "雕塑与 3D",
+  "count": 148
+ },
+ {
+  "slug": "minimalist-modern",
+  "name": "Minimalist & Modern",
+  "zh": "极简与现代",
+  "count": 122
+ },
+ {
+  "slug": "abstract",
+  "name": "Abstract",
+  "zh": "抽象",
+  "count": 118
+ },
+ {
+  "slug": "fantasy-scifi",
+  "name": "Fantasy & Sci-Fi",
+  "zh": "奇幻科幻",
+  "count": 89
+ },
+ {
+  "slug": "photography",
+  "name": "Photography",
+  "zh": "摄影",
+  "count": 87
+ },
+ {
+  "slug": "surreal-conceptual",
+  "name": "Surreal & Conceptual",
+  "zh": "超现实",
+  "count": 63
+ },
+ {
+  "slug": "interior-design",
+  "name": "Interior Design",
+  "zh": "室内设计",
+  "count": 60
+ },
+ {
+  "slug": "jewelry-design",
+  "name": "Jewelry & Accessories",
+  "zh": "珠宝设计",
+  "count": 57
+ },
+ {
+  "slug": "comics-cartoon",
+  "name": "Comics & Cartoon",
+  "zh": "漫画卡通",
+  "count": 51
+ },
+ {
+  "slug": "fashion",
+  "name": "Fashion & Costume",
+  "zh": "时尚",
+  "count": 52
+ },
+ {
+  "slug": "street-art",
+  "name": "Street Art & Graffiti",
+  "zh": "街头艺术",
+  "count": 40
+ },
+ {
+  "slug": "anime-manga",
+  "name": "Anime & Manga",
+  "zh": "动漫",
+  "count": 37
+ }
+]
